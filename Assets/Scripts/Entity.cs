@@ -52,6 +52,11 @@ public class Entity : MonoBehaviour
         currentHealth = maxHealth;
     }
 
+
+    void Start()
+    {
+        Debug.Log("Test from Github");
+    }
     protected virtual void Update()
     {
         JumpCollision();
